@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --primary: #60a5fa;
+  --secondary: #8b5cf6;
+  --dark-bg: #0b1423;
+  --darker-bg: #0a0f1a;
+  --card-bg: rgba(255,255,255,0.02);
+  --text-light: #e2e8f0;
+  --text-muted: #94a3b8;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--dark-bg);
+  color: white;
+}
+
+/* Utility classes can be added here if needed */
